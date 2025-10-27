@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1 class="title">Todo App</h1>
+            <button id="themeToggle">🌙</button>
+        </header>
+
+        <!-- Add Task Section -->
+        <section class="add-task">
+            <div class="inputs">
+                <input type="text" id="taskInput" placeholder="New task..." />
+                <input type="date" id="dueInput" placeholder="Due date" title="Due date" />
+                <select id="categoryInput">
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Urgent">Urgent</option>
+                </select>
+                <button id="addBtn">Add</button>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Search..." />
+            <select id="filterCategory">
+                <option value="All">All</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Urgent">Urgent</option>
+            </select>
+            <select id="sortTasks">
+                <option value="Newest">Newest</option>
+                <option value="Oldest">Oldest</option>
+                <option value="Due">Due Date</option>
+            </select>
+        </section>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
